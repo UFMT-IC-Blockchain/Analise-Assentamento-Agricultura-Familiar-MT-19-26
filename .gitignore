@@ -1,0 +1,22 @@
+# Imagens geradas dentro de cada gráfico
+graficos/**/imagens/**
+
+# Dados: ignorar apenas Dados.xlsx (manter cidades_regioes.xlsx)
+data/Dados.xlsx
+data/~$Dados.xlsx
+
+# Pasta agregadora de imagens na raiz
+Todas as imagens 10 a 18/
+Todas as imagens 19 a 26/
+
+# Arquivos zip na raiz
+/*.zip
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+**/__pycache__/
+Todas as imagens 27 a 34/
